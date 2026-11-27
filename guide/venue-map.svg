@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2440" height="1235" viewBox="-195 -55 2440 1235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="会場マップ">
+<style>/* 来賓向け：出店者・旬菜館向け（2026-11-25）から、音響・照明・電源の機材、電源の有無の色分け、発電機持参、調整中の凡例を外した版。
+     色：出店＝薄い黄、本部＝緑、ステージ＝橙 */
+  .park { fill:#F4F4F4; stroke:#555; stroke-width:2.5; stroke-dasharray:12 6; }
+  .cone { fill:#E8590C; stroke:#7A2E05; stroke-width:1.5; }
+  :root { --ink:#281A10; --line:#6B5A4C; --fill:#FDF3DC; --muted:#5A4A40; --bg:#fff; --eq:#1F5F8B; --eq-dark:#174A6D; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .stage { fill:#EE8060; stroke:#8A2C0A; stroke-width:3; }
+  .tbl { fill:#fff; stroke:#9A8C80; stroke-width:2; }
+  .fire { fill:#fff; stroke:#281A10; stroke-width:3; }
+  .play { fill:#fff; stroke:var(--line); stroke-width:2; }
+  .hq { fill:#9FE1CB; stroke:#0F6E56; stroke-width:3; }
+  .dj { fill:#F6C3B0; stroke:#8A2C0A; stroke-width:2; }
+  
+  
+  
+  
+  
+  svg text { font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif; fill:var(--ink); }
+  .lbl { font-size:30px; }
+  .lbl-s { font-size:24px; fill:var(--muted); }
+  .lbl-xs { font-size:20px; fill:var(--muted); }
+  .box { fill:var(--fill); stroke:var(--line); stroke-width:2; }
+  .pw { fill:#FAC775; stroke:#7A4808; stroke-width:4; }
+  .bldg { fill:#F1ECE6; stroke:var(--line); stroke-width:2; }
+  .ln { stroke:var(--line); stroke-width:2; fill:none; }
+  .eq { fill:#E6F0F7; stroke:var(--eq); stroke-width:3; stroke-dasharray:9 6; }
+  svg text.eq-t { font-size:19px; fill:var(--eq-dark); }
+  .led { fill:#E6F0F7; stroke:var(--eq); stroke-width:1.5; }
+  svg text.led-t { font-size:14px; fill:var(--eq-dark); text-anchor:middle; font-weight:normal; }
+  
+  
+  text { font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif; fill:#281A10; }
+</style>
+  <!-- ===== 11/25 追加：道路（図の上＝南南東） ===== -->
+  <rect x="-195" y="-50" width="2440" height="88" fill="#E4E4E4"/>
+  <text x="1025" y="6" text-anchor="middle" style="font-size:30px;font-weight:bold;fill:#5A4A40">道　路（南南東側）</text>
+  <!-- ===== 元図 ===== -->
+  <!-- 封鎖ライン（道路沿い。道路側は南南東） -->
+  <line class="ln" x1="40" y1="55" x2="400" y2="55"/>
+  <text class="lbl-s" x="432" y="66">封鎖</text>
+  <line class="ln" x1="560" y1="55" x2="1180" y2="55"/>
+  <text class="lbl-s" x="1250" y="66">封鎖</text>
+  <line class="ln" x1="1385" y1="55" x2="1845" y2="55"/>
+  <line class="ln" x1="1845" y1="55" x2="1845" y2="140"/>
+  <text class="lbl-s" x="1815" y="193">入口</text>
+  <line class="ln" x1="1845" y1="215" x2="1845" y2="275"/>
+  <text class="lbl-s" x="1815" y="323">出口</text>
+  <line class="ln" x1="1845" y1="345" x2="1845" y2="435"/>
+
+  <!-- 西側建物 -->
+  <rect class="bldg" x="22" y="220" width="153" height="235"/>
+  <text class="lbl" x="98" y="320" text-anchor="middle" style="writing-mode:vertical-rl">鮮魚店</text>
+  <rect class="bldg" x="22" y="455" width="153" height="365"/>
+  <text class="lbl" x="98" y="560" text-anchor="middle" style="writing-mode:vertical-rl">プレハブ</text>
+
+  <!-- ステージ -->
+  <rect class="stage" x="222" y="366" width="73" height="182"/>
+  <text class="lbl" x="258" y="433" text-anchor="middle" style="writing-mode:vertical-rl;font-size:26px">ステージ</text>
+
+  <!-- 来場用机 2列×7（14卓＝小5・大9。大小は描き分けない） -->
+  <g id="tables">
+    <circle class="tbl" cx="476" cy="370" r="26"/>
+    <circle class="tbl" cx="630" cy="370" r="26"/>
+    <circle class="tbl" cx="784" cy="370" r="26"/>
+    <circle class="tbl" cx="938" cy="370" r="26"/>
+    <circle class="tbl" cx="1091" cy="370" r="26"/>
+    <circle class="tbl" cx="1245" cy="370" r="26"/>
+    <circle class="tbl" cx="1399" cy="370" r="26"/>
+    <circle class="tbl" cx="476" cy="555" r="26"/>
+    <circle class="tbl" cx="630" cy="555" r="26"/>
+    <circle class="tbl" cx="784" cy="555" r="26"/>
+    <circle class="tbl" cx="938" cy="555" r="26"/>
+    <circle class="tbl" cx="1091" cy="555" r="26"/>
+    <circle class="tbl" cx="1245" cy="555" r="26"/>
+    <circle class="tbl" cx="1399" cy="555" r="26"/>
+    <text class="lbl-s" x="1440" y="378">来場用机</text>
+  </g>
+  <!-- 焚き火 -->
+  <g id="fire">
+    <circle cx="714" cy="463" r="16" class="fire"/><text class="lbl-xs" x="737" y="470">焚き火</text>
+    <circle cx="1181" cy="463" r="16" class="fire"/><text class="lbl-xs" x="1204" y="470">焚き火</text>
+  </g>
+
+  <!-- トランポリン -->
+  <text class="lbl-s" x="1570" y="448">トランポリン</text>
+  <rect class="play" x="1580" y="500" width="135" height="165"/>
+  <text class="lbl-xs" x="1580" y="694">16時まで</text>
+
+  <!-- DJブース -->
+  <text class="lbl-s" x="300" y="622" style="font-size:20px">DJブース</text>
+  <polygon class="dj" points="300,556 348,556 356,598 308,598"/>
+  <text x="300" y="648" style="font-size:22px;font-weight:bold;fill:#8A2C0A">→ 16時から MCスペース</text>
+
+
+  <!-- 東側建物 -->
+  <rect class="bldg" x="1755" y="470" width="185" height="220"/>
+  <text class="lbl" x="1847" y="592" text-anchor="middle">達人館</text>
+  <line class="ln" x1="1845" y1="690" x2="1845" y2="870"/>
+  <line class="ln" x1="1735" y1="745" x2="1735" y2="820" stroke-dasharray="8 8"/>
+  <text class="lbl-s" x="1775" y="765">関係車両用</text>
+  <text class="lbl-s" x="1775" y="800">通路</text>
+  <rect class="bldg" x="1755" y="870" width="185" height="120"/>
+  <text class="lbl" x="1847" y="942" text-anchor="middle">トイレ</text>
+
+  <!-- 南側建物 -->
+  <rect class="bldg" x="435" y="865" width="535" height="125"/>
+  <text class="lbl" x="702" y="940" text-anchor="middle">加工所</text>
+  <rect class="bldg" x="970" y="865" width="535" height="125"/>
+  <text class="lbl" x="1237" y="940" text-anchor="middle">旬菜館</text>
+  <text class="lbl-xs" x="702" y="1022" text-anchor="middle">←20m→</text>
+  <text class="lbl-xs" x="1237" y="1022" text-anchor="middle">←21m→</text>
+
+  <!-- 南側 関係車両用通路 -->
+  <line class="ln" x1="1065" y1="1060" x2="900" y2="1060"/>
+  <polygon points="900,1050 880,1060 900,1070" fill="#666"/>
+  <text class="lbl-s" x="1100" y="1068">関係車両用通路</text>
+
+  <!-- ===== 出店の配置（11/25：縮尺どおり。1張＝2.5m＝65。キッチンカーは2張分。下段の右端は旬菜館の右端） ===== -->
+  <g id="shops">
+    <!-- 上段（道路側）：テント3張＋キッチンカー4台（1台＝2張分）。全店が電源を使う -->
+    <rect class="box" x="470" y="115" width="65" height="65"/>
+    <text x="502.5" y="156" text-anchor="middle" style="font-size:24px;font-weight:bold">宵</text>
+    <rect class="box" x="535" y="115" width="65" height="65"/>
+    <text x="567.5" y="155" text-anchor="middle" style="font-size:20px;font-weight:bold">鳥福</text>
+    <rect class="box" x="600" y="115" width="65" height="65"/>
+    <text x="632.5" y="144" text-anchor="middle" style="font-size:16px;font-weight:bold">on the</text>
+    <text x="632.5" y="165" text-anchor="middle" style="font-size:16px;font-weight:bold">sly.</text>
+    <rect class="box" x="665" y="115" width="130" height="65"/>
+    <text x="730" y="145" text-anchor="middle" style="font-size:18px;font-weight:bold">Mio Gattina</text>
+    <text x="730" y="166" text-anchor="middle" style="font-size:14px;font-weight:bold">キッチンカー</text>
+    <rect class="box" x="795" y="115" width="130" height="65"/>
+    <text x="860" y="139" text-anchor="middle" style="font-size:20px;font-weight:bold">月鶏</text>
+    <text x="860" y="157" text-anchor="middle" style="font-size:13px;font-weight:bold">キッチンカー</text>
+    <text x="860" y="173" text-anchor="middle" style="font-size:13px;font-weight:bold">＋テント</text>
+    <rect class="box" x="925" y="115" width="130" height="65"/>
+    <text x="990" y="145" text-anchor="middle" style="font-size:18px;font-weight:bold">Peace sign</text>
+    <text x="990" y="166" text-anchor="middle" style="font-size:14px;font-weight:bold">キッチンカー</text>
+    <rect class="box" x="1055" y="115" width="130" height="65"/>
+    <text x="1120" y="137" text-anchor="middle" style="font-size:17px;font-weight:bold">とろり天使の</text>
+    <text x="1120" y="156" text-anchor="middle" style="font-size:17px;font-weight:bold">わらび餅</text>
+    <text x="1120" y="174" text-anchor="middle" style="font-size:13px;font-weight:bold">キッチンカー</text>
+    <!-- 入口の近く -->
+    <rect class="box" x="1560" y="115" width="65" height="65"/>
+    <text x="1636" y="143" text-anchor="start" style="font-size:18px;font-weight:bold">YABAKEI</text>
+    <text x="1636" y="165" text-anchor="start" style="font-size:18px;font-weight:bold">FOREST BASE</text>
+    <!-- 下段（旬菜館側）：右端＝旬菜館の右端（1505）。左から 豆岳…もみの木、筍が右端 -->
+    <rect class="box" x="530" y="713" width="65" height="65"/>
+    <text x="562.5" y="742" text-anchor="middle" style="font-size:19px;font-weight:bold">豆岳</text>
+    <text x="562.5" y="765" text-anchor="middle" style="font-size:19px;font-weight:bold">珈琲</text>
+    <rect class="box" x="595" y="713" width="65" height="65"/>
+    <text x="627.5" y="742" text-anchor="middle" style="font-size:19px;font-weight:bold">京町</text>
+    <text x="627.5" y="765" text-anchor="middle" style="font-size:19px;font-weight:bold">飲茶</text>
+    <rect class="box" x="660" y="713" width="65" height="65"/>
+    <text x="692.5" y="753" text-anchor="middle" style="font-size:19px;font-weight:bold">本田家</text>
+    <rect class="box" x="725" y="713" width="65" height="65"/>
+    <text x="757.5" y="753" text-anchor="middle" style="font-size:19px;font-weight:bold">天雲龍</text>
+    <rect class="box" x="790" y="713" width="65" height="65"/>
+    <text x="822.5" y="753" text-anchor="middle" style="font-size:20px;font-weight:bold">麗鹿</text>
+    <rect class="hq" x="855" y="713" width="130" height="65"/>
+    <text x="920" y="755" text-anchor="middle" style="font-size:28px;font-weight:bold">本部</text>
+    <rect class="box" x="985" y="713" width="195" height="65"/>
+    <text x="1082.5" y="753" text-anchor="middle" style="font-size:20px;font-weight:bold">樋桶の郷</text>
+    
+    <rect class="box" x="1180" y="713" width="65" height="65"/>
+    <text x="1212.5" y="742" text-anchor="middle" style="font-size:14px;font-weight:bold">サルディ</text>
+    <text x="1212.5" y="764" text-anchor="middle" style="font-size:14px;font-weight:bold">ナス</text>
+    <rect class="box" x="1245" y="713" width="65" height="65"/>
+    <text x="1277.5" y="752" text-anchor="middle" style="font-size:13px;font-weight:bold">TATEYA</text>
+    <rect class="box" x="1310" y="713" width="65" height="65"/>
+    <text x="1342.5" y="734" text-anchor="middle" style="font-size:17px;font-weight:bold">中津</text>
+    <text x="1342.5" y="752" text-anchor="middle" style="font-size:17px;font-weight:bold">みらい</text>
+    <text x="1342.5" y="770" text-anchor="middle" style="font-size:17px;font-weight:bold">義塾</text>
+    <rect class="box" x="1375" y="713" width="65" height="65"/>
+    <text x="1407.5" y="742" text-anchor="middle" style="font-size:19px;font-weight:bold">もみ</text>
+    <text x="1407.5" y="764" text-anchor="middle" style="font-size:19px;font-weight:bold">の木</text>
+    <rect class="box" x="1440" y="713" width="65" height="65"/>
+    <text x="1472.5" y="743" text-anchor="middle" style="font-size:20px;font-weight:bold">筍</text>
+    <text x="1472.5" y="764" text-anchor="middle" style="font-size:13px;font-weight:bold">（射的）</text>
+    <text x="232" y="205" style="font-size:22px;font-weight:bold">上段（道路側）</text>
+    <text x="250" y="760" style="font-size:22px;font-weight:bold">下段（旬菜館側）</text>
+  </g>
+
+
+
+  <!-- ===== 11/25 追加：大分交通（関係者駐車場） 鮮魚店・プレハブのさらに東（図の左） ===== -->
+  <g id="oita-kotsu">
+    <rect class="park" x="-180" y="300" width="180" height="520"/>
+    <g text-anchor="middle" style="font-weight:bold">
+      <text x="-90" y="500" style="font-size:30px">大分交通</text>
+      <text x="-90" y="540" style="font-size:18px">（大交北部バス</text>
+      <text x="-90" y="564" style="font-size:18px">耶馬渓営業所）</text>
+      <text x="-90" y="620" style="font-size:24px;fill:#8A2C0A">関係者駐車場</text>
+    </g>
+  </g>
+
+  <!-- ===== 11/25 追加：本部・生産者・来賓の専用駐車場（トイレの辺り・4台＝生産者2・本部1・来賓1） ===== -->
+  <g id="staff-parking">
+    <rect class="park" x="1962" y="820" width="260" height="130"/>
+    <line class="ln" x1="2027" y1="820" x2="2027" y2="950"/>
+    <line class="ln" x1="2092" y1="820" x2="2092" y2="950"/>
+    <line class="ln" x1="2157" y1="820" x2="2157" y2="950"/>
+    <g text-anchor="middle" style="font-weight:bold">
+      <text x="2092" y="760" style="font-size:17px">本部・生産者・来賓の</text>
+      <text x="2092" y="782" style="font-size:17px">専用駐車場</text>
+      <text x="1994" y="890" style="font-size:16px">生産者</text>
+      <text x="2059" y="890" style="font-size:16px">生産者</text>
+      <text x="2124" y="890" style="font-size:16px">本部</text>
+      <text x="2189" y="890" style="font-size:16px">来賓</text>
+      <text x="2092" y="980" style="font-size:17px">4台</text>
+    </g>
+  </g>
+
+  <!-- ===== 11/25 追加：方位（図の上＝道路側＝南南東。北は図の下やや左） ===== -->
+  <g id="north" transform="translate(2125,180)">
+    <circle r="52" fill="#fff" stroke="#9A8C80" stroke-width="2"/>
+    <g transform="rotate(202.5)">
+      <line x1="0" y1="40" x2="0" y2="-28" stroke="#281A10" stroke-width="4"/>
+      <polygon points="0,-46 -12,-22 12,-22" fill="#281A10"/>
+    </g>
+    <text x="-36" y="96" text-anchor="middle" style="font-size:26px;font-weight:bold">北</text>
+    <text x="-25" y="-66" text-anchor="middle" style="font-size:17px">上（道路側）＝南南東</text>
+  </g>
+
+  <!-- ===== 凡例 ===== -->
+  <g style="font-size:24px">
+    <rect class="box" x="40" y="1090" width="50" height="30"/><text x="104" y="1114">出店</text>
+    <rect class="hq" x="220" y="1090" width="50" height="30"/><text x="284" y="1114">本部</text>
+    <rect class="stage" x="400" y="1090" width="50" height="30"/><text x="464" y="1114">ステージ</text>
+    <text x="2230" y="1162" text-anchor="end" style="font-size:20px">※ 当日の状況により配置が変わる場合があります。</text>
+  </g>
+</svg>
