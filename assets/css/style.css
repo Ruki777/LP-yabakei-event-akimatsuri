@@ -901,3 +901,9 @@ html{scroll-padding-top:16px}
 .menu-panel a{display:block;padding:12px 18px;font-family:var(--font-head);font-weight:700;font-size:15px;color:var(--brown);text-decoration:none}
 .menu-panel li+li a{border-top:1px dashed rgba(90,58,34,.25)}
 .menu-panel a:hover{background:var(--cream)}
+
+/* 開催当日の告知（決行＋天気予報の画像）2026-11-27 */
+.go-notice{background:var(--cream);text-align:center;padding:30px 16px 34px}
+.go-head{display:inline-block;margin:0;background:var(--red);color:#fff;font-family:var(--font-pop);font-size:clamp(20px,5.2vw,32px);line-height:1.45;padding:10px 24px;border-radius:14px;box-shadow:0 6px 0 rgba(90,58,34,.25)}
+.go-sub{margin:14px auto 16px;font-size:15px;color:var(--text);max-width:560px}
+.go-notice img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;border-radius:14px;box-shadow:0 10px 28px rgba(40,20,10,.22)}
