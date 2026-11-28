@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>来場者受付｜耶馬溪ジビエフェス2026</title>
+<!--
+  会場の古いアンケート用iPad（QRを読めず、Googleフォームのページも重くて落ちる）向けの軽い入力ページ。
+  2026-11-28 戸高さん指示。答えは Googleフォーム「耶馬溪観光秋まつり 来場者受付」に直接送る（同じ回答一覧に入る）。
+  古い Safari でも動くよう、外部の読み込みなし・古い書き方の JavaScript だけで作っている。
+  フォームの質問を変えたら、下の entry. の番号と選択肢もそろえること。
+-->
+<style>
+body{margin:0;background:#FFF6D9;color:#3A2A1E;font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;font-size:18px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+h1{background:#5A3A24;color:#FFD84D;font-size:22px;margin:0 -16px 16px;padding:14px 16px;text-align:center}
+.lead{background:#fff;border-radius:10px;padding:12px 14px;margin:0 0 18px;font-size:16px}
+.q{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}
+.q h2{font-size:19px;margin:0 0 4px}
+.q .note{font-size:14px;color:#7A5A3E;margin:0 0 8px}
+.req{color:#C0392B;font-size:14px;font-weight:bold;margin-left:4px}
+label.opt{display:block;border:2px solid #E3D3B5;border-radius:8px;padding:12px 12px 12px 46px;margin:8px 0 0;position:relative;font-size:18px}
+label.opt input{position:absolute;left:14px;top:50%;margin-top:-11px;width:22px;height:22px}
+label.opt.on{border-color:#1F6B3A;background:#EAF5EC}
+input.txt{display:block;width:100%;box-sizing:border-box;-webkit-box-sizing:border-box;font-size:18px;padding:10px;border:2px solid #E3D3B5;border-radius:8px;margin-top:8px;-webkit-appearance:none}
+.err{display:none;color:#C0392B;font-weight:bold;font-size:16px;margin-top:8px}
+.btn{display:block;width:100%;font-size:22px;font-weight:bold;color:#fff;background:#C0392B;border:0;border-radius:40px;padding:16px;margin:24px 0 0;-webkit-appearance:none}
+.btn.gray{background:#7A6A5A;font-size:18px;padding:12px}
+#sending,#done,#fail{display:none;text-align:center}
+#done .box{background:#fff;border:4px solid #1F6B3A;border-radius:14px;padding:28px 16px;margin-top:20px}
+#done .big{font-size:32px;font-weight:bold;color:#1F6B3A;margin:0 0 12px}
+#fail .box{background:#fff;border:4px solid #C0392B;border-radius:14px;padding:24px 16px;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>耶馬溪観光秋まつり 来場者受付</h1>
+
+<div id="formArea">
+<p class="lead">ご来場ありがとうございます。<br>グループで1回だけ入力してください（約30秒）。<br>送信後の画面を、受付のスタッフにお見せください。<br>※お名前・連絡先はお聞きしません。</p>
+
+<form id="f" action="#" onsubmit="return false">
+
+<div class="q" id="q-people">
+<h2>何人でご来場されましたか？<span class="req">必須</span></h2>
+<p class="note">ご自身を含めた人数を選んでください</p>
+<label class="opt"><input type="radio" name="entry.148492729" value="1人">1人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="2人">2人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="3人">3人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="4人">4人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="5人">5人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="6人">6人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="7人">7人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="8人">8人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="9人">9人</label>
+<label class="opt"><input type="radio" name="entry.148492729" value="10人以上">10人以上</label>
+<p class="err">人数を選んでください</p>
+</div>
+
+<div class="q">
+<h2>10人以上の方は、人数を数字で入力してください</h2>
+<input class="txt" type="text" name="entry.344465798" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+</div>
+
+<div class="q" id="q-area">
+<h2>どちらからお越しですか？<span class="req">必須</span></h2>
+<label class="opt"><input type="radio" name="entry.1100263681" value="耶馬溪町">耶馬溪町</label>
+<label class="opt"><input type="radio" name="entry.1100263681" value="中津市（耶馬溪町以外）">中津市（耶馬溪町以外）</label>
+<label class="opt"><input type="radio" name="entry.1100263681" value="大分県内（中津市以外）">大分県内（中津市以外）</label>
+<label class="opt"><input type="radio" name="entry.1100263681" value="福岡県">福岡県</label>
+<label class="opt"><input type="radio" name="entry.1100263681" value="熊本県">熊本県</label>
+<label class="opt"><input type="radio" name="entry.1100263681" value="その他">その他</label>
+<p class="err">どちらからお越しか選んでください</p>
+</div>
+
+<div class="q">
+<h2>「その他」を選んだ方は、どちらからお越しか教えてください（任意）</h2>
+<input class="txt" type="text" name="entry.1714170744" autocomplete="off">
+</div>
+
+<div class="q">
+<h2>ご来場の方の年代（任意・あてはまるものすべて）</h2>
+<label class="opt"><input type="checkbox" name="entry.84979555" value="子ども（小学生以下）">子ども（小学生以下）</label>
+<label class="opt"><input type="checkbox" name="entry.84979555" value="10代">10代</label>
+<label class="opt"><input type="checkbox" name="entry.84979555" value="20〜30代">20〜30代</label>
+<label class="opt"><input type="checkbox" name="entry.84979555" value="40〜50代">40〜50代</label>
+<label class="opt"><input type="checkbox" name="entry.84979555" value="60代以上">60代以上</label>
+</div>
+
+<div class="q">
+<h2>このイベントを何で知りましたか？（任意・あてはまるものすべて）</h2>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="Instagram">Instagram</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="チラシ・ポスター">チラシ・ポスター</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="知り合いから">知り合いから</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="ホームページ">ホームページ</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="新聞・テレビ・ラジオ">新聞・テレビ・ラジオ</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="通りがかり">通りがかり</label>
+<label class="opt"><input type="checkbox" name="entry.2084906719" value="__other_option__" id="srcOther">その他</label>
+<input class="txt" type="text" name="entry.2084906719.other_option_response" id="srcOtherText" placeholder="その他の内容" autocomplete="off">
+</div>
+
+<button class="btn" type="button" id="send">送信する</button>
+</form>
+</div>
+
+<div id="sending"><p style="font-size:22px;margin-top:40px">送信しています…</p></div>
+
+<div id="done">
+<div class="box">
+<p class="big">受付完了です</p>
+<p>この画面を受付のスタッフにお見せください。<br>耶馬溪ジビエfestivalをお楽しみください！</p>
+</div>
+<button class="btn gray" type="button" id="next">次の方の入力へ（スタッフ用）</button>
+</div>
+
+<div id="fail">
+<div class="box">
+<p style="font-size:22px;font-weight:bold;color:#C0392B;margin:0 0 8px">送信できませんでした</p>
+<p>インターネットにつながっているか確かめて、もう一度お試しください。</p>
+</div>
+<button class="btn" type="button" id="retry">入力画面に戻る</button>
+</div>
+
+</div>
+<script>
+// 古い Safari でも動くよう、var と function だけで書いている。
+(function(){
+  var URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdpGIMo6Y4UM2AZW0_O3c1OJENCYv25TUWwz6frdLYdTS5TBw/formResponse';
+  var form = document.getElementById('f');
+  function $(id){ return document.getElementById(id); }
+  function show(id){ var a=['formArea','sending','done','fail']; for(var i=0;i<a.length;i++){ $(a[i]).style.display = (a[i]===id?'block':'none'); } window.scrollTo(0,0); }
+
+  // 選んだ選択肢の枠に色を付ける
+  function paint(){
+    var ls = form.getElementsByTagName('label');
+    for(var i=0;i<ls.length;i++){
+      var inp = ls[i].getElementsByTagName('input')[0];
+      ls[i].className = 'opt' + (inp && inp.checked ? ' on' : '');
+    }
+  }
+  form.onchange = paint;
+  form.onclick = function(){ setTimeout(paint, 0); };
+  // 「その他」の内容を書いたら、「その他」にもチェックを入れる
+  $('srcOtherText').onkeyup = function(){ if(this.value){ $('srcOther').checked = true; paint(); } };
+
+  function checked(name){
+    var els = form.elements[name]; if(!els) return false;
+    if(els.length === undefined) return els.checked;
+    for(var i=0;i<els.length;i++){ if(els[i].checked) return true; }
+    return false;
+  }
+  function setErr(qid, on){ var e=$(qid).getElementsByTagName('p'); e = e[e.length-1]; e.style.display = on?'block':'none'; }
+
+  $('send').onclick = function(){
+    var ok1 = checked('entry.148492729'), ok2 = checked('entry.1100263681');
+    setErr('q-people', !ok1); setErr('q-area', !ok2);
+    if(!ok1){ $('q-people').scrollIntoView(); return; }
+    if(!ok2){ $('q-area').scrollIntoView(); return; }
+
+    // 送る中身を組み立てる（Googleフォームが受け取る形）
+    var parts = [], els = form.elements;
+    for(var i=0;i<els.length;i++){
+      var el = els[i];
+      if(!el.name) continue;
+      if((el.type==='radio'||el.type==='checkbox') && !el.checked) continue;
+      if(el.type==='text' && !el.value) continue;
+      if(el.name==='entry.2084906719.other_option_response' && !$('srcOther').checked) continue;
+      parts.push(encodeURIComponent(el.name) + '=' + encodeURIComponent(el.value));
+    }
+    var body = parts.join('&');
+
+    if(navigator.onLine === false){ show('fail'); return; }
+    show('sending');
+    var x = new XMLHttpRequest(), finished = false;
+    // Google は返事の中身を読ませない（別のサイトからの送信のため）。
+    // 送信自体は届くので、通信が終わった時点で「受付完了」を出す。つながらないときは時間切れで失敗を出す。
+    function end(){ if(finished) return; finished = true; show(x.status===0 && x._timeout ? 'fail' : 'done'); }
+    x.open('POST', URL, true);
+    x.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+    x.timeout = 20000;
+    x.ontimeout = function(){ x._timeout = true; end(); };
+    x.onreadystatechange = function(){ if(x.readyState===4){ setTimeout(end, 0); } };
+    try { x.send(body); } catch(e){ show('fail'); }
+  };
+
+  function reset(){ form.reset(); paint(); setErr('q-people', false); setErr('q-area', false); show('formArea'); }
+  $('next').onclick = reset;
+  $('retry').onclick = function(){ show('formArea'); };
+})();
+</script>
+</body>
+</html>

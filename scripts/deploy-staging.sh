@@ -17,7 +17,7 @@ TMP="$(mktemp -d)"
 git clone -q "$REPO" "$TMP/site" 2>/dev/null
 cd "$TMP/site"
 git rm -rq --ignore-unmatch . >/dev/null
-for f in index.html 404.html .nojekyll assets guide; do cp -R "$SRC/$f" .; done
+for f in index.html 404.html .nojekyll assets guide survey; do cp -R "$SRC/$f" .; done
 printf 'User-agent: *\nDisallow: /\n' > robots.txt
 python3 - <<'EOF'
 import re
