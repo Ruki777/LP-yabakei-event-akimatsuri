@@ -122,8 +122,8 @@
         <span class="venue"><span class="lbl">会場</span><span class="vname">耶馬溪ふるさと村旬菜館駐車場<span style="display:inline-block">（大分県中津市耶馬溪町）</span></span></span>
       </p>
     </div>
-    <div class="badges"><span class="badge-free">入場無料</span><a class="badge-lottery" href="#presale" aria-label="ハズレなし 鷽替抽選券 予約受付中 1枚1,000円"><span class="l1">ハズレなし！</span><span class="l2">鷽替抽選券</span><span class="l3">予約受付中</span><span class="l4">1枚<b>1,000</b>円</span></a></div>
-    <div class="hero-presale"><a class="btn-presale-l" href="#presale"><span class="nw">抽選券を</span><span class="nw">事前に予約する ▶</span></a></div>
+    <!-- 2026-12-01 終了に合わせて「鷽替抽選券 予約受付中」のバッジと「抽選券を事前に予約する」ボタンを外した -->
+    <div class="badges"><span class="badge-free">入場無料</span></div>
     <p class="kouen">後援：中津市／中津耶馬溪観光協会／大分合同新聞</p>
   </div>
 
@@ -143,11 +143,10 @@
   </svg>
 </section>
 
-<!-- 開催当日の告知（2026-11-27 追加）。天気画像は 秋祭りプロジェクトの 06_広報・集客/当日の天気_告知用/ から写したもの -->
-<section class="go-notice" id="weather">
-  <p class="go-head"><span class="nw">11月28日（土）</span><span class="nw">予定どおり決行します</span></p>
-  <p class="go-sub">当日の天気予報（11月27日時点）です。</p>
-  <img src="assets/img/weather-1128.jpg?v=3" width="1080" height="1350" alt="11月28日（土）当日の天気予報：11時くもり15℃、13時13℃（小雨がぱらつくかも）、15時くもり12℃、17時くもり10℃、19時くもり8℃。暖かい服装でお越しください。">
+<!-- 終了の告知（2026-12-01 追加）。開催当日の「決行します」と天気予報の画像（assets/img/weather-1128.jpg・ファイルは残してある）から差し替え -->
+<section class="go-notice" id="finished">
+  <p class="go-head"><span class="nw">本年の開催は</span><span class="nw">終了しました</span></p>
+  <p class="go-sub"><span class="nw">ご来場いただいた皆さま、</span><span class="nw">ありがとうございました。</span><br><span class="nw">来年も開催する予定です。</span><span class="nw">どうぞご期待ください。</span></p>
 </section>
 
 <!-- チラシが完成したらこのコメントを外し、assets/img/flyer.jpg を置く
@@ -337,17 +336,10 @@
     <a href="https://yabakei-event.jp/">耶馬溪イベント トップ</a>
   </nav>
   <p>&copy; 2026 耶馬溪観光秋まつり企画運営委員会</p>
-  <!-- 関係者用：QRを読めず Googleフォームも開けない会場のアンケート用iPadから、軽い入力ページ survey/ を開くリンク（2026-11-28 戸高さん指示・目立たせない） -->
-  <p style="margin:14px 0 0;font-size:11px"><a href="survey/" style="color:rgba(255,255,255,.45);text-decoration:underline">アンケート（会場iPad用）</a></p>
+  <!-- 2026-12-01 終了に合わせて、会場iPad用アンケート（survey/）へのリンクを外した。survey/ のページ自体は残してある -->
 </footer>
 
-<a class="fab hide" id="fab" href="#presale">鷽替抽選券を予約する</a>
-<script>
-(function(){var f=document.getElementById('fab'),h=document.querySelector('.hero'),p=document.getElementById('presale'),vh=true,vp=false;
-function u(){f.classList.toggle('hide',vh||vp)}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.target===h)vh=e.isIntersecting;else vp=e.isIntersecting});u()});
-io.observe(h);io.observe(p)})();
-</script>
+<!-- 2026-12-01 終了に合わせて、画面の下に浮かぶ「鷽替抽選券を予約する」ボタンとその表示切り替えの処理を外した -->
 <script>
 (function(){var b=document.getElementById('menu-btn'),p=document.getElementById('menu-panel');
 function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');p.hidden=!o;b.classList.toggle('open',o)}
